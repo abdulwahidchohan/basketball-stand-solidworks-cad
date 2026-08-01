@@ -1,0 +1,2 @@
+# basketball-stand-solidworks-cad
+
